@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Преподаватель ВШЭ | Курс по Вайбкодингу</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.3em;
+            opacity: 0.9;
+        }
+
+        .hse-badge {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .section {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .avatar {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 4em;
+            margin: 0 auto;
+        }
+
+        .course-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #667eea;
+        }
+
+        .lectures {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .lecture-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .lecture-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .lecture-number {
+            background: #667eea;
+            color: white;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .lecture-card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        .lecture-card p {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .section {
+                padding: 25px;
+            }
+
+            .lectures {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Преподаватель ВШЭ</h1>
+            <p>Автор и ведущий курса по вайбкодингу</p>
+            <div class="hse-badge">🎓 НИУ ВШЭ</div>
+        </header>
+
+        <section class="section">
+            <h2>Обо мне</h2>
+            <div class="about-grid">
+                <div class="avatar">👨‍🏫</div>
+                <div>
+                    <p>Приветствую! Я преподаватель Высшей школы экономики, специализирующийся на современных подходах к разработке программного обеспечения с использованием искусственного интеллекта.</p>
+                    <br>
+                    <p>Моя миссия — научить студентов эффективно использовать возможности больших языковых моделей (LLM) для ускорения и улучшения процесса разработки кода. В эпоху, когда ИИ становится неотъемлемой частью работы программиста, важно понимать не только как писать код, но и как правильно взаимодействовать с ИИ-ассистентами.</p>
+                    <br>
+                    <div class="course-info">
+                        <strong>🚀 Мой курс:</strong> «Вайбкодинг: от основ до продвинутого уровня»
+                        <br>
+                        <strong>📚 Количество лекций:</strong> 12
+                        <br>
+                        <strong>🎯 Уровень:</strong> от начинающего до продвинутого
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Программа курса</h2>
+            <p style="margin-bottom: 30px; font-size: 1.1em;">Курс состоит из 12 лекций, которые проведут вас от знакомства с LLM до продвинутых техник вайбкодинга.</p>
+            
+            <div class="lectures">
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 1</span>
+                    <h3>Введение в LLM</h3>
+                    <p>Что такое большие языковые модели, как они работают и почему они изменили мир разработки.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 2</span>
+                    <h3>Основы промптинга</h3>
+                    <p>Искусство составления эффективных запросов к ИИ. Базовые техники и лучшие практики.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 3</span>
+                    <h3>Продвинутый промптинг</h3>
+                    <p>Chain-of-thought, few-shot learning, системные промпты и другие продвинутые техники.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 4</span>
+                    <h3>Знакомство с вайбкодингом</h3>
+                    <p>Философия вайбкодинга. Как ИИ меняет подход к написанию кода.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 5</span>
+                    <h3>Инструменты вайбкодера</h3>
+                    <p>Обзор современных ИИ-ассистентов: GitHub Copilot, Cursor, Claude и другие.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 6</span>
+                    <h3>Рефакторинг с ИИ</h3>
+                    <p>Как использовать ИИ для улучшения существующего кода, оптимизации и устранения багов.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 7</span>
+                    <h3>Генерация кода</h3>
+                    <p>Эффективные стратегии генерации кода с помощью ИИ. От прототипа до продакшена.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 8</span>
+                    <h3>Тестирование и отладка</h3>
+                    <p>Использование ИИ для написания тестов, поиска и исправления ошибок.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 9</span>
+                    <h3>Работа с документацией</h3>
+                    <p>Автоматическая генерация документации, комментариев и объяснение чужого кода.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 10</span>
+                    <h3>Архитектурные решения</h3>
+                    <p>Как ИИ помогает проектировать архитектуру приложений и принимать технические решения.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 11</span>
+                    <h3>Безопасность и этика</h3>
+                    <p>Риски использования ИИ в разработке. Безопасность кода и этические аспекты.</p>
+                </div>
+
+                <div class="lecture-card">
+                    <span class="lecture-number">Лекция 12</span>
+                    <h3>Продвинутый вайбкодинг</h3>
+                    <p>Мастер-класс по вайбкодингу. Реальные кейсы и лучшие практики от эксперта.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="text-align: center;">
+            <h2>Свяжитесь со мной</h2>
+            <p style="font-size: 1.1em; margin-bottom: 20px;">
+                Заинтересованы в курсе или хотите узнать больше? Буду рад ответить на ваши вопросы!
+            </p>
+            <a href="mailto:teacher@hse.ru" class="contact-btn">📧 Написать письмо</a>
+        </section>
+
+        <footer>
+            <p>© 2024 Преподаватель ВШЭ | Курс по вайбкодингу</p>
+            <p>Национальный исследовательский университет «Высшая школа экономики»</p>
+        </footer>
+    </div>
+</body>
+</html>
